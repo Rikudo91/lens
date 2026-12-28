@@ -1,0 +1,6 @@
+<resources>
+    <color name="ground">#111514</color>
+    <style name="Theme.Lens" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/ground</item>
+    </style>
+</resources>
